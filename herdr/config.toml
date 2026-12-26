@@ -3,4 +3,7 @@
 prefix = "ctrl+\\"
 
 [ui.sidebar.agents]
-rows = [["state_icon", "machine", "workspace", "tab"], ["terminal_title_stripped"], ["agent"]]
+rows = [["state_icon", "machine", "workspace", "tab"], ["terminal_title_stripped"]]
+
+[ui.sidebar.agents.rows_by_agent]
+agy = [["state_icon", "machine", "workspace", "tab"], ["$session_title"]]
