@@ -1,0 +1,3 @@
+[keys]
+# The default, ctrl+b, is backward-char in Emacs. This is the same key as in Zellij.
+prefix = "ctrl+\\"
