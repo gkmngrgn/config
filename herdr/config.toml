@@ -1,6 +1,9 @@
 [keys]
 # The default, ctrl+b, is backward-char in Emacs. This is the same key as in Zellij.
 prefix = "ctrl+\\"
+focus_agent = "alt+1..9"
+previous_agent = "prefix+["
+next_agent = "prefix+]"
 
 [ui.sidebar.agents]
 rows = [["state_icon", "machine", "workspace", "tab"], ["terminal_title_stripped"]]
