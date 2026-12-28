@@ -8,7 +8,7 @@ font-feature = -calt, -liga, -dlig
 window-padding-y = 0
 window-padding-x = 0
 window-padding-balance = true
-window-padding-color = background
+window-padding-color = extend
 theme = Ultra Dark
 palette = 0=#000000
 
