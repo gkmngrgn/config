@@ -1,0 +1,15 @@
+# herdr-core (hc) configuration
+# Linux/macOS: ~/.config/herdr-core/config.toml
+# Windows:     %APPDATA%\herdr-core\config.toml
+
+# Override the shell for new terminals and keep-recovery.
+# shell = ["zsh"]
+
+# Set false so hc never types notes or <hc> tags on its own.
+# notes = true
+
+# Seconds a draft holds sends and notes after your last key (0 = quiet pause only).
+# draft_wait = 60
+
+# Show a lost kept program's last saved screen above the new shell on recovery.
+restore_screen = true
