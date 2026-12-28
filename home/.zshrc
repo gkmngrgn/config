@@ -34,6 +34,6 @@ fi
 
 test -f "/usr/share/nvm/init-nvm.sh" && . "/usr/share/nvm/init-nvm.sh"
 
-alias emc="emacsclient -c"
+alias edit="emacsclient -t"
 alias ls="ls --color=auto"
 # alias claude="~/.claude/local/claude"
