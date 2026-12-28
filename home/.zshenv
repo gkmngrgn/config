@@ -1,8 +1,9 @@
 export CLICOLOR=1
 export COLORTERM="truecolor"
 export DOSH_ENV="development"
-export ALTERNATE_EDITOR=""
+export ALTERNATE_EDITOR="nano"
 export EDITOR="emacsclient -t"
+export VISUAL="emacsclient -t"
 export HISTFILE=$HOME/.zsh_history
 export HISTSIZE=10000
 export LANG="en_US.UTF-8"
